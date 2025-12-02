@@ -1,0 +1,86 @@
+.message {
+    margin-top: 20px;
+    margin-right: 370px;
+    margin-bottom: 10px;
+}
+
+.imageAndText {
+    display: flex;
+    flex-direction: row-reverse;
+
+}
+
+.imageAndText img {
+    margin-top: 11px;
+    width: 48px;
+    height: 48px;
+}
+
+.text {
+    position: relative;
+    background-color: #0066CC;
+    display: block;
+    max-width: 575px;
+    min-height: 60px;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+    overflow-x: hidden;
+    text-align: end;
+    padding-right: 15px;
+    padding-left: 10PX;
+    /* border-radius: 7px; */
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 0px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    margin-right: 10px;
+}
+
+
+
+.text:after {
+    content: '';
+    position: absolute;
+    right:-10px;
+    top: 53px;
+    width: 0;
+    height: 0;
+    border-top: 7px solid transparent;
+    /* border-right: 15px solid #0066CC; */
+    border-bottom: 0px solid transparent;
+    border-left: 10px solid #0066CC;
+}
+
+.name {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-style: 'SemiBold';
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    text-align: right;
+    padding: 7px 0 5px 0;
+}
+
+.messageText {
+    font-size: 16px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    letter-spacing: 0%;
+    line-height: 100%;
+    color: #FFFFFF;
+    font-style: "Regular";
+}
+
+.time {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-style: "SemiBold";
+    font-size: 10px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+    text-align: right;
+    padding: 5px 11px 0;
+}

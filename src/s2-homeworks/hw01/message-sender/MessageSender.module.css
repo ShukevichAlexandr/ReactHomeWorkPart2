@@ -1,0 +1,41 @@
+.sendForm {
+    height: 60px;
+    display: flex;
+    margin-left: 420px;
+    margin-top: 60px;
+    gap: 40px;
+
+}
+
+.textarea {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 976px;
+    height: 40px !important;
+    border-radius: 20px;
+    background-color: #dbdbdbd5;
+    overflow: hidden;
+    resize: none;
+    padding: 10px 0 0 5px;
+
+
+}
+
+
+.button {
+    width: 120px;
+    height: 40px ;
+    background-color: #0066CC;
+    border-radius: 20px;
+    color: #FFFFFF;
+}
+
+.button:hover {
+    cursor: pointer;
+}
+
+.button:active {
+    background-color: #3d55df;
+    transform: translateY(2px);
+}
